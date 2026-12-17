@@ -1,0 +1,6 @@
+# Mintgo website
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://mintgo.in/sitemap.xml

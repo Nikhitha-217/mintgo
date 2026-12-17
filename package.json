@@ -1,0 +1,15 @@
+{
+  "name": "mintgo-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mintgo website and admin panel",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0"
+  }
+}
